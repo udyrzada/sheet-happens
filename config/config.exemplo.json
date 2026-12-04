@@ -1,0 +1,14 @@
+{
+  "spreadsheet_id": "SEU_ID_DA_PLANILHA",
+  "service_account_file": "conta-servico.json",
+  "sheet_id": null,
+  "sheet_name": null,
+  "gemini_model": "gemini-3.5-flash-lite",
+  "gemini_api_key_file": "gemini-chave.txt",
+  "gemini_enabled": false,
+  "gemini_test_mode": false,
+  "sumatra_path": null,
+  "request_timeout": 180,
+  "max_scan_rows": 10000,
+  "history_limit": 50
+}
